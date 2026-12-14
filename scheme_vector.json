@@ -7,7 +7,7 @@
   "stripeGap": 0.8,
   "stationFontSize": 7,
   "labelBgOpacity": 0.5,
-  "updatedAt": 1796974766,
+  "updatedAt": 1797261334,
   "lines": [
     {
       "id": "line_1",
@@ -2030,7 +2030,8 @@
       "oneWayLineIds": [],
       "lineDirections": {
         "line_4": "rev"
-      }
+      },
+      "altStopKey": "Улица Мистюкова"
     },
     {
       "id": "st_0dyb7w7",
