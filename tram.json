@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-20T22:15:38",
+  "trams": [
+    {
+      "id": "st_1797794136251",
+      "active": true,
+      "route": "1",
+      "run": "1",
+      "date_from": "2026-12-20",
+      "date_to": "2026-12-20",
+      "day_type": "all",
+      "preset": "city_day",
+      "board": "229",
+      "title": "Ведропарад",
+      "note": "Ведро едет на списание",
+      "custom_emoji": "",
+      "custom_color1": "",
+      "custom_color2": ""
+    }
+  ]
+}
