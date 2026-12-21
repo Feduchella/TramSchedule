@@ -1,22 +1,5 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T20:02:00.508Z",
-  "trams": [
-    {
-      "id": "st_1797883313320",
-      "active": true,
-      "route": "1к",
-      "run": "5",
-      "date_from": "2026-12-21",
-      "date_to": "2026-12-21",
-      "day_type": "all",
-      "preset": "new_year",
-      "board": "398",
-      "title": "Новогодний трамвай",
-      "note": "Наряжен сообществом \"Липецкий трамвай\"",
-      "custom_emoji": "",
-      "custom_color1": "",
-      "custom_color2": ""
-    }
-  ]
+  "updated_at": "2026-12-21T20:03:28.771Z",
+  "trams": []
 }
