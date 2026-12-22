@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T05:15:59.893Z",
+  "updated_at": "2026-12-22T12:40:31.064Z",
   "trams": [
     {
       "id": "st_1797916548312",
-      "active": true,
+      "active": false,
       "route": "1к",
       "run": "3",
       "date_from": "2026-12-22",
